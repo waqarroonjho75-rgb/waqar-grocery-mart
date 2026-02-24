@@ -1,0 +1,51 @@
+/* Grocery Theme Styling */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero-grocery {
+    height: 70vh;
+    background: linear-gradient(to right, rgba(255,255,255,0.9), rgba(255,255,255,0.1)), 
+                url('https://images.unsplash.com/photo-1534723452862-4c874018d66d?auto=format&fit=crop&w=1500&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Product Card Styling */
+.product-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border-color: #198754;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Section Padding */
+section {
+    padding: 80px 0;
+}
+
+/* Navbar Brand Styling */
+.navbar-brand {
+    letter-spacing: 1px;
+}
